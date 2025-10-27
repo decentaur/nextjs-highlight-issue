@@ -1,0 +1,7 @@
+body {
+  background-color: gray;
+}
+
+::highlight(highlight-test) {
+  color: white;
+}
